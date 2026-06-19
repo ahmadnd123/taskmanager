@@ -28,6 +28,6 @@ if ($count > 0) {
         "users_phone" => $phone,
         "users_verifiycode" => $verifiycode
     );
-    SendEmail($email, "pytotmjhwvukmxxd", "Verification Code  Ecommerce", "Your verification code is: " . $verifiycode);
+    SendEmail("Verification Code Task Manager App", "Your verification code is: " . $verifiycode, $email);
     insertData("users", $data);
 }

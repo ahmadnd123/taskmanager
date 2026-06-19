@@ -21,5 +21,5 @@ result($count);
 if($count>0){
     $data = array("users_verifiycode"=>$verifiycode);
     updateData("users",$data,"users_email = '$email'",false);
-    SendEmail($email, "pytotmjhwvukmxxd", "Verification Code  Ecommerce", "Your verification code is: " . $verifiycode);
+    SendEmail("Verification Code  Task Manager App", "Your verification code is: " . $verifiycode, $email);
 }

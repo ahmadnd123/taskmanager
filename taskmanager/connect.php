@@ -1,5 +1,5 @@
 <?php
-$dsn = "mysql:host=localhost;dbname=ecommerceapp";
+$dsn = "mysql:host=localhost;dbname=taskmanager";
 $user = "root";
 $pass = "";
 $option = array(

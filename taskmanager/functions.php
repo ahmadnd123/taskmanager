@@ -194,7 +194,7 @@ function result($count)
         printFailed();
     }
 }
-function SendEmail($email, $apppassword, $title, $body)
+function SendEmail($title, $body, $email)
 {
     $mail = new PHPMailer(true);
 
@@ -203,14 +203,14 @@ function SendEmail($email, $apppassword, $title, $body)
         $mail->SMTPDebug = SMTP::DEBUG_OFF;
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
-        $mail->Username = $email;
-        $mail->Password = $apppassword;
+        $mail->Username = "ahmadnd2005nd@gmail.com";
+        $mail->Password = "pytotmjhwvukmxxd";
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port = 587;
 
-        $mail->setFrom($email, 'Support');
+        $mail->setFrom("ahmadnd2005nd@gmail.com", 'Support');
         $mail->addAddress($email);
-        $mail->addReplyTo($email, 'Support');
+        $mail->addReplyTo("ahmadnd2005nd@gmail.com", 'Support');
 
         $mail->isHTML(false);
         $mail->Subject = $title;
@@ -223,5 +223,6 @@ function SendEmail($email, $apppassword, $title, $body)
         return false;
     }
 }
+
 
 
